@@ -30,7 +30,18 @@ app.get('/', (req, res) => {
   });
 });
 
+// Health (root)
 app.get('/health', (req, res) => {
+  res.json({ 
+    status: 'OK', 
+    database: 'Not connected (using mock data)', 
+    timestamp: new Date().toISOString(),
+    port: PORT
+  });
+});
+
+// ✅ Health (under /api) so the frontend check /api/health works
+app.get('/api/health', (req, res) => {
   res.json({ 
     status: 'OK', 
     database: 'Not connected (using mock data)', 
