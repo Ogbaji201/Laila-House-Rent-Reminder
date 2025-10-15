@@ -1,0 +1,75 @@
+{
+  "properties": [
+    {
+      "id": "1",
+      "name": "Laila House",
+      "address": "Laila House - Professionals & Students first choice for accommodation",
+      "currency": "GBP",
+      "landlordEmail": "management@lailahouse.com",
+      "type": "multi_unit",
+      "createdAt": "2024-01-15"
+    }
+  ],
+  "apartmentUnits": [
+    {
+      "id": "1",
+      "propertyId": "1",
+      "Floor": "C",
+      "unitNumber": "Flat 1",
+      "rentAmount": 525,
+      "rentType": "professional",
+      "contractMonths": 12,
+      "baseRent": 525,
+      "tenantName": "Ginika Idemnili",
+      "tenantEmail": "GinikaID@example.com",
+      "tenantPhone": "+44 1234 567890",
+      "isActive": true,
+      "leaseStartDate": "2025-01-10",
+      "leaseEndDate": "2025-12-31"
+    },
+    {
+      "id": "2",
+      "propertyId": "1",
+      "Floor": "A",
+      "unitNumber": "Flat 2",
+      "rentAmount": 480,
+      "rentType": "student",
+      "contractMonths": 12,
+      "baseRent": 480,
+      "tenantName": "Kenechukwu Sarah Johnson",
+      "tenantEmail": "sarah.Kene@example.com",
+      "isActive": true,
+      "leaseStartDate": "2025-01-13",
+      "leaseEndDate": "2025-11-31"
+    },
+    {
+      "id": "3",
+      "propertyId": "1", 
+      "Floor": "B",
+      "unitNumber": "Flat 3",
+      "rentAmount": 550,
+      "rentType": "professional",
+      "contractMonths": 6,
+      "baseRent": 550,
+      "tenantName": "Ayomi Mensa Kweku",
+      "tenantEmail": "Mensa.Kweku@example.com",
+      "isActive": true,
+      "leaseStartDate": "2025-03-19",
+      "leaseEndDate": "2025-09-31"
+    },
+    {
+      "id": "4",
+      "propertyId": "1", 
+      "unitNumber": "Flat 4",
+      "rentAmount": 480,
+      "rentType": "student",
+      "contractMonths": 6,
+      "baseRent": 550,
+      "tenantName": "Adaeze Mary Ezenkwe",
+      "tenantEmail": "adaeze.mary@example.com",
+      "isActive": true,
+      "leaseStartDate": "2025-02-13",
+      "leaseEndDate": "2025-10-21"
+    }
+  ]
+}
